@@ -8,6 +8,20 @@ Built with React, TypeScript, and modern frontend development tools.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://car-showroom-inky-kappa.vercel.app)
 
+## 📸 Screenshots
+
+### Vehicle Catalog
+
+![Vehicle Catalog](./screenshots/desktop.png)
+
+### Vehicle Details
+
+![Vehicle Details](./screenshots/vehicle-details.png)
+
+### Mobile View
+
+<img src="./screenshots/mobile.png" alt="Mobile View" width="300" />
+
 ## 🛠 Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
