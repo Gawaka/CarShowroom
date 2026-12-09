@@ -123,4 +123,4 @@ User-created reviews are stored locally in the browser.
 
 Maksym — Frontend Developer
 
-[GitHub Profile](https://github.com/Gawaka)
+[![GitHub](https://img.shields.io/badge/GitHub-Gawaka-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gawaka)
