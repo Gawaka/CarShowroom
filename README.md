@@ -16,16 +16,15 @@ Built with React, TypeScript, and modern frontend development tools.
 
 ### Desktop — Vehicle Details
 
-![Vehicle Details](./screenshots/desktop-vehicle-details.png)
+![Vehicle Details](./screenshots/vehicle-details-desctop.png)
 
 ### Mobile Experience
 
 <p align="center">
   <img src="./screenshots/mobile-home.png" width="30%" alt="Mobile Catalog" />
-  <img src="./screenshots/mobile-vehicle-details.png" width="30%" alt="Mobile Vehicle Details" />
-  <img src="./screenshots/mobile-comments.png" width="30%" alt="Mobile Comments" />
+  <img src="./screenshots/mobile.png" width="30%" alt="Mobile Vehicle Details" />
+  <img src="./screenshots/mobile-coments.png" width="30%" alt="Mobile Comments" />
 </p>
-
 ## 🛠 Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
